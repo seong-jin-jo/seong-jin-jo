@@ -13,10 +13,10 @@ Giver 성향의 인간입니다. 만든 것과 배운 것을 여기에 공개합
 | | 프로젝트 | 기술 챌린지 |
 |---|---|---|
 | <img src="assets/logo-zeroone.svg" width="22"> | **ZERO-ONE 커뮤니티** | 비개발자가 자기 서비스를 만드는 IT 커뮤니티. 반응형 웹 풀 프로덕트를 기획부터 운영까지. Next.js · React · Spring |
-| 📈 | **경제링고** | iOS · Android · 앱인토스 · 웹 네 곳에 모두 배포한 경제 학습 앱 
-| 🎭 | **AI Character Chat** | LoRA 튜닝과 인스턴트 캐릭터. 상황이 바뀌어도 캐릭터 정체성을 유지한 채 음성·영상·채팅을 서빙 |
-| 🧭 | **AI nomad agent** | Claude Code류 에이전트 루프를 직접 구현. 작업에 따라 무검열 모델로 라우팅 |
-| 🎛️ | **AI Contents Studio** | 하네스를 사용자 제품으로. 조립 계층 GUI 위에서 생성 → 편집 → 발행 → 성과 eval 루프 |
+| <img src="assets/logo-econlingo.png" width="22"> | **경제링고** | iOS · Android · 앱인토스 · 웹 네 곳에 모두 배포한 경제 학습 앱 |
+| <img src="assets/logo-mimong.png" width="22"> | **AI Character Chat** | LoRA 튜닝과 인스턴트 캐릭터. 상황이 바뀌어도 캐릭터 정체성을 유지한 채 음성·영상·채팅을 서빙 |
+| <img src="assets/logo-nomad.svg" width="22"> | **AI nomad agent** | Claude Code류 에이전트 루프를 직접 구현. 작업에 따라 무검열 모델로 라우팅 |
+| <img src="assets/logo-studio.svg" width="22"> | **AI Contents Studio** | 하네스를 사용자 제품으로. 조립 계층 GUI 위에서 생성 → 편집 → 발행 → 성과 eval 루프 |
 
 ### 극실용주의 시리즈 (무료 연재)
 
@@ -42,4 +42,8 @@ Giver 성향의 인간입니다. 만든 것과 배운 것을 여기에 공개합
 
 ### 다루는 도구
 
-Spring · React/Next.js · Docker · Proxmox · Tailscale · Cloudflare · GA4 · Claude Code · Codex
+- **웹·앱**: Java · Spring Boot · TypeScript · React · Next.js · React Native(Expo) · 앱인토스
+- **데이터**: PostgreSQL · MySQL · Supabase
+- **인프라**: Docker · Proxmox · Tailscale · Cloudflare · Vercel · GitHub Actions
+- **AI**: Claude Code · Codex · 에이전트 하네스 설계 · LoRA 튜닝 · vLLM 서빙 · n8n
+- **그로스**: GA4 · Google Tag Manager
